@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Historia del Arte | Evolución y Grandes Artistas</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f3f8;
+      color: #222;
+      line-height: 1.7;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: linear-gradient(to right, #6a1b9a, #8e24aa);
+      color: white;
+      text-align: center;
+      padding: 3rem 1rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      animation: fadeIn 2s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    nav {
+      background: #333;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 1rem;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      background: #8e24aa;
+      border-radius: 5px;
+    }
+
+    section {
+      padding: 2rem;
+      background: white;
+      margin: 1rem auto;
+      border-radius: 10px;
+      width: 90%;
+      max-width: 1000px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    section:hover {
+      transform: scale(1.02);
+    }
+
+    h2 {
+      color: #6a1b9a;
+      border-bottom: 3px solid #8e24aa;
+      display: inline-block;
+      padding-bottom: 0.3rem;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .gallery img, .gallery video {
+      width: 100%;
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+    }
+
+    .gallery img:hover, .gallery video:hover {
+      transform: scale(1.05);
+    }
+
+    button {
+      background: #8e24aa;
+      color: white;
+      border: none;
+      padding: 0.7rem 1rem;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 1rem;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #6a1b9a;
+    }
+
+    .info {
+      display: none;
+      margin-top: 1rem;
+      background: #f3e5f5;
+      padding: 1rem;
+      border-radius: 5px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 0.7rem;
+      max-width: 400px;
+      margin: 1rem auto;
+    }
+
+    input, textarea, button[type="submit"] {
+      padding: 0.7rem;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    button[type="submit"] {
+      background: #8e24aa;
+      color: white;
+      border: none;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button[type="submit"]:hover {
+      background: #6a1b9a;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background: #333;
+      color: white;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Historia del Arte 🎨</h1>
+    <p>Un viaje visual desde las cavernas hasta el arte contemporáneo</p>
+  </header>
+
+  <nav>
+    <a href="#prehistoria">Prehistoria</a>
+    <a href="#antiguedad">Antigüedad</a>
+    <a href="#renacimiento">Renacimiento</a>
+    <a href="#movimientos">Movimientos Artísticos</a>
+    <a href="#moderno">Arte Moderno</a>
+    <a href="#registro">Registro</a>
+  </nav>
+
+  <section id="prehistoria">
+    <h2>Arte Prehistórico</h2>
+    <p>
+     El **Arte Prehistórico** es el conjunto de manifestaciones artísticas realizadas por el ser humano antes de la invención de la escritura. Refleja las creencias, el modo de vida y la relación con la naturaleza de nuestros ancestros. Se divide en grandes etapas:
+
+### 1. Paleolítico (Antigua Edad de Piedra)
+
+* **Periodo:** Desde hace unos $40,000$ hasta $10,000$ a.C.
+* **Características:**
+    * **Arte Rupestre o Parietal:** Pinturas y grabados dentro de cuevas (como Altamira o Lascaux).
+    * **Temática:** Se centra en la representación **naturalista** y detallada de grandes animales (bisontes, mamuts, caballos). Se cree que tenía una función mágico-religiosa, tal vez para propiciar la caza.
+    * **Arte Mobiliar:** Pequeñas esculturas transportables, siendo las más famosas las "Venus" paleolíticas (como la de Willendorf), figuras femeninas con atributos exagerados que simbolizan la fertilidad.
+
+### 2. Neolítico (Nueva Edad de Piedra)
+
+* **Periodo:** Desde $8,000$ hasta $3,000$ a.C. (asociado a la invención de la agricultura y el sedentarismo).
+* **Características:**
+    * **Pintura:** Pasa del naturalismo al **esquematismo** y la abstracción. Se representan escenas narrativas de la vida comunitaria (caza, danza, agricultura) con figuras humanas muy estilizadas.
+    * **Arquitectura Megalítica:** Construcciones con grandes piedras (*megalitos*) relacionadas principalmente con el culto a los muertos o rituales. Las formas más comunes son:
+        * **Menhir:** Piedra grande clavada verticalmente.
+        * **Dolmen:** Dos o más piedras verticales cubiertas por una losa horizontal (cámara funeraria).
+        * **Cromlech:** Círculo de menhires (como Stonehenge).
+    * **Cerámica:** Adquiere gran importancia como nueva forma de arte decorativo y utilitario.
+    </p>
+    <div class="gallery">
+      <img src="https://concepto.de/wp-content/uploads/2020/01/arte-prehistorico-altamira-ejemplos-e1580224616622.jpg" alt="Cueva de Altamira">
+      <img src="https://i.pinimg.com/originals/67/a8/a2/67a8a2eeba931a5f31fec575a60b69d8.jpg" alt="Pinturas de Chauvet">
+      <img src="https://dn721903.ca.archive.org/0/items/paleolithic-cave-art-animation/Paleolithic%20Cave%20Art%20%20animation.gif">
+    </div>
+    <button onclick="toggleInfo('prehistoriaInfo')">Más información</button>
+    <div class="info" id="prehistoriaInfo">
+      <p>Estas obras se realizaron hace más de 30,000 años con pigmentos naturales. Servían como rituales mágicos para la caza o expresiones espirituales del entorno.</p>
+    </div>
+  </section>
+
+  <section id="antiguedad">
+    <h2>Arte en la Antigüedad</h2>
+    <p>
+      El arte de la Antigüedad en **Egipto, Grecia y Roma** marca las bases de la civilización occidental, mostrando contrastes fascinantes en sus propósitos, formas y estilos.
+
+### 1. Antiguo Egipto (aprox. 3100 a.C. – 30 a.C.)
+
+* **Propósito:** Principalmente funcional, religioso y funerario. Su objetivo era asegurar la vida eterna y la estabilidad cósmica (Maat). El arte no estaba hecho para ser visto, sino para ser efectivo para el más allá.
+* **Características:**
+    * **Inmutabilidad y Estabilidad:** El arte es sólido, duradero y sigue un canon estricto y repetitivo a lo largo de 3000 años.
+    * **Escultura:** Estática, solemne, monumental. Las figuras se representan en posturas frontales y rígidas, reflejando su naturaleza divina o eterna.
+    * **Pintura y Relieve:** Aplicación de la **Ley de la Frontalidad**, donde el cuerpo se ve de frente (hombros y ojo) y la cabeza, cintura y extremidades de perfil. Uso de jerarquía de tamaño (el faraón o dios es más grande).
+    * **Arquitectura:** Monumental y pétrea. Se destacan las **pirámides**, los **templos** con grandes salas hipóstilas y la arquitectura funeraria (mastabas, hipogeos).
+
+### 2. Antigua Grecia (aprox. 900 a.C. – 31 a.C.)
+
+* **Propósito:** Celebrar al **ser humano** (Humanismo), buscar la belleza ideal (*kalokagathía*) y expresar valores cívicos y filosóficos.
+* **Características:**
+    * **Idealismo y Perfección:** Búsqueda de la belleza, la proporción y la armonía, basándose en el estudio de la anatomía y el uso de cánones (como el de Policleto).
+    * **Escultura:** Evoluciona de la rigidez arcaica a la perfección atlética y serena del Periodo Clásico (uso del *contrapposto* para dar movimiento), y culmina con el dramatismo y realismo del Periodo Helenístico.
+    * **Arquitectura:** Se basa en la **arquitectura adintelada** (sin arcos ni bóvedas). El edificio más importante es el **Templo**, definido por sus órdenes arquitectónicos: **Dórico, Jónico y Corintio**.
+
+### 3. Antigua Roma (aprox. 509 a.C. – 476 d.C.)
+
+* **Propósito:** Exaltar el poder del Imperio, la figura del emperador y tener una **función práctica** (utilitaria y propagandística).
+* **Características:**
+    * **Eclecticismo y Prácticidad:** Adoptan y transforman gran parte del arte griego (idealismo) y etrusco (realismo), enfocándolo en las necesidades del Imperio.
+    * **Escultura:** Destaca el **retrato hiperrealista** (a diferencia del idealismo griego), buscando la veracidad de los rasgos y la expresión. El busto y las estatuas ecuestres son comunes.
+    * **Arquitectura:** Es la mayor contribución. Utilizan el **arco, la bóveda y la cúpula** (heredados de los etruscos y posibles gracias al uso del *opus caementicium* o cemento). Se enfocan en obras públicas y de ingeniería, como **acueductos, calzadas, termas, anfiteatros** (Coliseo), y el **Panteón**.
+
+ **Egipto** busca la **eternidad** a través de formas estables y religiosas. **Grecia** busca la **belleza y el ideal humano** a través de la armonía y la proporción. **Roma** busca la **funcionalidad y el poder** a través de la ingeniería, el realismo y la difusión del Imperio.
+    </p>
+    <div class="gallery">
+      <img src="https://hch.tv/wp-content/uploads/2018/02/abu-simbel-1068x558.jpg" alt="Arte Egipcio">
+      <img src="https://st4.depositphotos.com/1000848/23923/i/950/depositphotos_239235086-stock-photo-paris-france-march-28-2017.jpg" alt="Escultura griega">
+      <img src="https://media.tenor.com/IRvpQR8V1YwAAAAd/sculpture-art.gif" alt="Escultor animada">
+    </div>
+  </section>
+
+  <section id="renacimiento">
+    <h2>Renacimiento</h2>
+    <p>
+
+   El **Arte del Renacimiento** fue un periodo fascinante que se desarrolló en Europa, principalmente en Italia, a partir del siglo XIV. Su nombre, que significa "volver a nacer", refleja el interés por recuperar los valores estéticos y filosóficos de la Antigüedad clásica (Grecia y Roma).
+
+Se caracterizó por el **Humanismo**, que puso al ser humano y a su potencial en el centro de la creación. Artistas como **Leonardo da Vinci, Miguel Ángel** y **Rafael** buscaron la **perfección técnica**, el **ideal de belleza** y el **naturalismo**. Introdujeron innovaciones como la **perspectiva lineal** para crear una ilusión de profundidad realista, el estudio de la anatomía y el dominio del *sfumato* (gradación suave de la luz y el color). Las obras no solo representaban temas religiosos, sino también retratos, mitología y escenas cotidianas, celebrando la razón, la proporción y la armonía.
+    </p>
+    <div class="gallery">
+      <img src="https://historia.nationalgeographic.com.es/medio/2018/06/11/01-mona-lisa-marco-gioconda-louvre_2d7f91a1.jpg" alt="Mona Lisa">
+      <img src="https://www.am.com.mx/u/fotografias/m/2023/1/8/f768x1-452231_452358_5050.jpg" alt="David de Miguel Ángel">
+      <img src="https://i.pinimg.com/originals/40/39/9d/40399dde690325194cbd249d8e85be7c.gif" alt="Artista pintando ">
+    </div>
+  </section>
+
+  <section id=" Un Viaje por los Movimientos Artísticos">
+    <h2>Movimientos Artísticos</h2>
+    <p>
+La historia del arte es una sucesión de estilos que responden a su tiempo. El Renacimiento (S. XV-XVI) revivió el idealismo y la armonía clásica, poniendo al ser humano en el centro. Le siguió el Barroco (S. XVII), que se centró en la emoción intensa, el dinamismo y el dramatismo del claroscuro.
+
+En el siglo XIX, el Romanticismo priorizó el sentimiento sobre la razón, mientras que el Realismo optó por reflejar la vida cotidiana sin adornos. La gran ruptura llega con el Impresionismo (finales S. XIX), que liberó la pincelada para capturar la luz y la atmósfera.
+
+El siglo XX marcó el auge de las Vanguardias. El Cubismo (Picasso) rompió la perspectiva fragmentando la realidad, y el Expresionismo distorsionó las formas para transmitir emociones internas. El Surrealismo (Dalí) exploró el mundo del inconsciente y los sueños. Finalmente, el Arte Pop (Warhol) de posguerra incorporó la imaginería de la cultura de masas y el consumo, redefiniendo qué podía ser considerado arte.</p>
+    <div class="gallery">
+      <img src="https://facts.net/wp-content/uploads/2024/10/26-facts-about-claude-monet-1729732991.jpg" alt="Impresionismo - Monet">
+      <img src="https://www.artistdatabase.com/sites/default/files/top-artist-works/Pablo%20Picasso.jpg" alt="Cubismo - Picasso">
+      <img src="https://upload.wikimedia.org/wikipedia/en/d/dd/The_Persistence_of_Memory.jpg" alt="Surrealismo - Dalí">
+      <img src="https://2.bp.blogspot.com/-pKRHEv6JyZU/UIiXejpYwuI/AAAAAAAAA3U/5lb1EAhRXwY/s1600/marilines.jpg" alt="Pop Art - Lichtenstein">
+      <img src="https://i.pinimg.com/originals/b2/88/22/b288227947943f2f053cdd932b2c0e6d.gif"alt="Pintor en acción">
+    </div>
+    <button onclick="toggleInfo('movInfo')">Ver más sobre movimientos</button>
+    <div class="info" id="movInfo">
+      <p>
+        <b>Impresionismo:</b> buscaba capturar la luz y el color, destacando artistas como Monet. <br>
+        <b>Cubismo:</b> rompió la perspectiva tradicional, liderado por Picasso y Braque. <br>
+        <b>Surrealismo:</b> exploró los sueños y el subconsciente, con Dalí como figura central. <br>
+        <b>Pop Art:</b> reflejó la cultura popular moderna, con Andy Warhol y Roy Lichtenstein.
+      </p>
+    </div>
+  </section>
+
+  <section id="moderno">
+    <h2>Arte Moderno y Contemporáneo</h2>
+    <p>
+
+**Arte Moderno** (aprox. 1860-1960)
+
+Es la época de las **Vanguardias**. Se caracteriza por la **ruptura radical** con la tradición, el academicismo y la representación fiel de la realidad. Los artistas se enfocaron en la **subjetividad**, la **abstracción** y la búsqueda de nuevos lenguajes formales.
+
+* **Pregunta Clave:** ¿Cómo hago arte de una manera nueva?
+* **Movimientos Destacados:** Impresionismo, Cubismo, Surrealismo, Expresionismo Abstracto.
+
+**Arte Contemporáneo** (aprox. 1960-Actualidad)
+
+Surge como una extensión y, a veces, un rechazo, del Modernismo. La **idea o concepto** prima sobre la destreza manual o la estética. Es **interdisciplinar** (instalación, *performance*, videoarte) y busca constantemente la **reflexión social** y la crítica a la cultura de masas.
+
+* **Pregunta Clave:** ¿Qué es arte?
+* **Movimientos Destacados:** Pop Art, Arte Conceptual, Minimalismo.
+    </p>
+    <div class="gallery">
+      <img src="https://imagenpng.com/wp-content/uploads/2019/02/La-noche-estrellada.jpg" alt="Noche estrellada">
+      <img src="https://upload.wikimedia.org/wikipedia/en/7/74/PicassoGuernica.jpg" alt="Guernica">
+      <img src="https://i.pinimg.com/originals/11/70/60/117060b6593df0c2a58a12498b7bd163.gif" alt="Artista moderno pintando">
+    </div>
+  </section>
+
+  <section id="registro">
+    <h2>Regístrate y sé parte del arte</h2>
+    <p>Únete a nuestra comunidad y recibe novedades sobre exposiciones y cursos gratuitos.</p>
+    <form>
+      <input type="text" placeholder="Nombre completo" required>
+      <input type="email" placeholder="Correo electrónico" required>
+      <textarea placeholder="¿Por qué te apasiona el arte?" rows="4"></textarea>
+      <button type="submit">Registrarme</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Historia del Arte | Proyecto educativo interactivo</p>
+  </footer>
+
+  <script>
+    function toggleInfo(id) {
+      const info = document.getElementById(id);
+      info.style.display = info.style.display === "block" ? "none" : "block";
+    }
+  </script>
+</body>
+</html>
